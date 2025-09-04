@@ -1,0 +1,18 @@
+First meeting: 5 May 2025
+- Meeting up
+- Read through project specification
+- Decide how to divide the work between the two of us
+- Decided to have a go at our own, have check up every 2-3 days
+
+Pair programming: 24 May 2025:
+- Implemented stage 4
+
+Communication through messages:
+- Koji figured out stage 1, but not yet passing all cases
+- Planning after test cases released, both tried to implement to Koji's logic
+- Long implemented another stage 1. Stage 2 and 3 currently in dev with Koji's version
+- Koji implemented stage 2 and 3. Long worked around stage 2 and 3 current state
+- Long and Koji both implemented stage 4 with a pair programming session, not passing all test cases
+- Long fixed stage 4 1 of the failed test cases
+- Both currently debugging for the last test case
+- Strech goal not attempted
